@@ -1,0 +1,15 @@
+<design>
+  <size width="1280" height="720"/>
+  <color name="primary" value="#9B72CF"/>
+  <color name="body-text" value="#F0EEF5"/>
+  <color name="secondary-text" value="#9BA3B5"/>
+  <color name="page-background" value="#0B0F19"/>
+  <color name="card-surface" value="#161B2B"/>
+  <color name="divider" value="#2A3143"/>
+  <color name="accent" value="#4EE5B6"/>
+  <font name="display" family="Inter" size="72"/>
+  <font name="heading" family="Inter" size="40"/>
+  <font name="body" family="Inter" size="24"/>
+  <font name="caption" family="Inter" size="15"/>
+  <font name="data" family="Inter" size="40"/>
+</design>
